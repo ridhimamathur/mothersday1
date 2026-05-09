@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mother's Day Balloons</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Decorative backdrop: hearts & bubbles (not interactive) -->
+  <div class="decor-layer" aria-hidden="true">
+    <span class="heart h1"></span>
+    <span class="heart h2"></span>
+    <span class="heart h3"></span>
+    <span class="heart h4"></span>
+    <span class="heart h5"></span>
+    <span class="heart h6"></span>
+    <span class="heart h7"></span>
+    <span class="heart h8"></span>
+    <span class="heart h9"></span>
+    <span class="heart h10"></span>
+    <span class="heart h11"></span>
+    <span class="heart h12"></span>
+    <span class="bubble b1"></span>
+    <span class="bubble b2"></span>
+    <span class="bubble b3"></span>
+    <span class="bubble b4"></span>
+    <span class="bubble b5"></span>
+    <span class="bubble b6"></span>
+    <span class="bubble b7"></span>
+    <span class="bubble b8"></span>
+    <span class="bubble b9"></span>
+    <span class="bubble b10"></span>
+    <span class="bubble b11"></span>
+    <span class="bubble b12"></span>
+  </div>
+
+  <main class="page">
+    <header class="hero">
+      <h1>Happy Mother's Day</h1>
+      <p class="hero-byline">to Mumma from hany</p>
+      <p>Tap each balloon to reveal a memory and a sweet message.</p>
+    </header>
+
+    <section class="balloon-grid" aria-label="Mother's Day balloons">
+      <button class="balloon" data-id="1" aria-label="Open balloon 1"><span>1</span></button>
+      <button class="balloon" data-id="2" aria-label="Open balloon 2"><span>2</span></button>
+      <button class="balloon" data-id="3" aria-label="Open balloon 3"><span>3</span></button>
+      <button class="balloon" data-id="4" aria-label="Open balloon 4"><span>4</span></button>
+      <button class="balloon" data-id="5" aria-label="Open balloon 5"><span>5</span></button>
+      <button class="balloon" data-id="6" aria-label="Open balloon 6"><span>6</span></button>
+    </section>
+
+    <footer class="site-footer">
+      <div class="flower-garden" aria-hidden="true">
+        <span class="flower">🌸</span>
+        <span class="flower">🌺</span>
+        <span class="flower">🌷</span>
+        <span class="flower">💐</span>
+        <span class="flower">🌼</span>
+        <span class="flower">🌸</span>
+        <span class="flower">🌺</span>
+        <span class="flower">🌷</span>
+        <span class="flower">🌼</span>
+        <span class="flower">💐</span>
+      </div>
+      <p class="footer-note">Made with love</p>
+    </footer>
+  </main>
+
+  <div class="modal hidden" id="memoryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="close-btn" id="closeModal" aria-label="Close popup">&times;</button>
+      <img id="modalImage" src="" alt="Mother's Day memory photo">
+      <h2 id="modalTitle"></h2>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
